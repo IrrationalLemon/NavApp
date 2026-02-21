@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NavApp</string>
+    <string name="header1">Маршрутный лист</string>
+    <string name="info1">5 заказов • ~28 км</string>
+    <string name="order_num">№ 1284</string>
+    <string name="order_time1">09:00–10:00</string>
+    <string name="address1">ул. Ленина, 45, кв. 12</string>
+    <string name="customer1">Алексей М. • +7 (999) 123-45-67</string>
+    <string name="begin">НАЧАТЬ</string>
+    <string name="num_order2">№ 1285</string>
+    <string name="order_time2">10:30–11:30</string>
+    <string name="address2">пр. Мира, 128, офис 305</string>
+    <string name="customer2">ООО Техно• +7 (999) 234-56-78</string>
+    <string name="num_order3">№ 1286</string>
+    <string name="order_time3">12:00–13:00</string>
+    <string name="address3">ул. Гагарина, 15, подъезд 3</string>
+    <string name="customer3">Марина К. • +7 (999) 345-67-89</string>
+    <string name="home_icon">⌂</string>
+    <string name="text1">Маршрут</string>
+    <string name="map_icon">⌖</string>
+    <string name="text2">Карта</string>
+    <string name="profile_icon">○</string>
+    <string name="text3">Профиль</string>
+</resources>
